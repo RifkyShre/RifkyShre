@@ -1,34 +1,22 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0077FF&height=200&section=header&text=RifkyShre&fontSize=40&fontColor=fff"/>
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00FFAA&center=true&vCenter=true&width=500&lines=Aditya+Rifky;RifkyShre;WhatsApp+Bot+Developer;Teknisi+Komputer;Web+Developer" />
 </p>
 
-# Hi, I'm Aditya Rifky 👋
+---
 
-Also known as **RifkyShre / Rifky Computer**
-
-🚀 Pengembang Bot WhatsApp & Teknisi Komputer dari Indonesia 🇮🇩  
+## 🧠 About Me
+Hi, I'm **Aditya Rifky (RifkyShre)**  
+💻 Developer Bot WhatsApp & Teknisi Komputer dari Indonesia 🇮🇩  
 
 ---
 
-## 💡 About Me
-Aditya Rifky (RifkyShre) adalah developer bot WhatsApp dan teknisi komputer yang fokus pada automasi digital, pembuatan website, serta layanan service dan penjualan komputer.
-
----
-
-## 🛠️ Skills
-- JavaScript (CJS & ESM)
-- Node.js & Baileys API
-- HTML, CSS (Web Development)
-- API Integration (AI, Downloader, dll)
-- Service & Maintenance Komputer
-
----
-
-## 🤖 Projects
-- WhatsApp Bot Automation
-- AI Auto Reply Bot
-- Media Downloader Bot
-- RPG Chat System
+## 🛠️ Tech Stack
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
 
 ---
 
@@ -51,9 +39,4 @@ https://rifkyshre.web.id
 ---
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=RifkyShre&show_icons=true)
-
----
-
-## 🔗 Connect
-- GitHub: https://github.com/RifkyShre
+![Stats](https://github-readme-stats.vercel.app/api?username=RifkyShre&show_icons=true&theme=tokyonight)
