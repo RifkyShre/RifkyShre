@@ -1,14 +1,18 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0077FF&height=200&section=header&text=RifkyShre&fontSize=40&fontColor=fff"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00FFAA&center=true&vCenter=true&width=500&lines=Aditya+Rifky;RifkyShre;WhatsApp+Bot+Developer;Teknisi+Komputer;Web+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00FFAA&center=true&vCenter=true&width=600&lines=Aditya+Rifky;RifkyShre;Bot+WhatsApp+Developer;Teknisi+Komputer;Web+Developer" />
 </p>
 
 ---
 
-## 🧠 About Me
+## 👋 About Me
 Hi, I'm **Aditya Rifky (RifkyShre)**  
-💻 Developer Bot WhatsApp & Teknisi Komputer dari Indonesia 🇮🇩  
+💻 Teknisi Komputer & Web Developer  
+🤖 Bot WhatsApp Developer  
+📍 Pekanbaru, Indonesia 🇮🇩  
+
+Saya fokus di pengembangan bot WhatsApp, web development, serta service dan maintenance komputer.
 
 ---
 
@@ -20,21 +24,32 @@ Hi, I'm **Aditya Rifky (RifkyShre)**
 
 ---
 
+## 🚀 Projects
+- 🤖 WhatsApp Bot Automation
+- 📥 Media Downloader Bot
+- 🎮 RPG Chat System
+- 🌐 Website Development
+
+---
+
 ## 💼 Experience
-- 🏢 Link Com – Teknisi Komputer  
-- 🏢 Y Com – Teknisi Komputer  
-- 🔧 Service Laptop & PC  
+- 🏢 Link Com — Teknisi Komputer
+- 🏢 Y Com — Teknisi Komputer
+- 🔧 Service Laptop & PC
 
 ---
 
 ## 🛒 Business
-- Facebook: https://www.facebook.com/share/1AmS7rTAaw/  
-- Jual, service & sewa komputer  
+- 🏪 Rifky Computer Pekanbaru
+- 💻 Jual, service & sewa komputer
+- Facebook: https://www.facebook.com/rifkycomputerr
 
 ---
 
-## 🌐 Portfolio
-https://rifkyshre.web.id
+## 🌐 Connect
+- GitHub: https://github.com/RifkyShre
+- 👤 Personal: https://www.facebook.com/rifkyshre
+- 🌐 Website: https://rifkyshre.web.id
 
 ---
 
