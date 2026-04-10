@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00FFAA&center=true&vCenter=true&width=500&lines=Aditya+Rifky;RifkyShre;WhatsApp+Bot+Developer;Teknisi+Komputer;Web+Developer" />
+</p>
+
 # Hi, I'm Aditya Rifky 👋
 
 Also known as **RifkyShre / Rifky Computer**
