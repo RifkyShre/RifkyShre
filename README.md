@@ -49,7 +49,7 @@ Saya fokus di pengembangan bot WhatsApp, web development, serta service dan main
 ## 🌐 Connect
 - GitHub: https://github.com/RifkyShre
 - 👤 Personal: https://www.facebook.com/rifkyshre
-- 🌐 Website: https://rifkyshre.web.id
+- 🌐 Website: https://rifkyshre.biz.id
 
 ---
 
